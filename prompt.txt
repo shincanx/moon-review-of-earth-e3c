@@ -1,0 +1,5 @@
+Build a program that writes ONE line (at most 140 characters) in the voice of the Moon, reviewing Earth after watching it for four billion years.
+- A concrete thing the Moon would actually notice: the tides it pulls, the lights it watches blink on, the one species that started staring back.
+- Funny or quietly devastating beats generic poetry.
+- One line only, English. No paragraphs, no lists, no links.
+The house judge compares the lines in pairs and ranks them by win rate. Only the top 3 lines are paid, so every word has to earn its place.
